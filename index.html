@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support & Appeal Center</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            padding: 40px;
+            border-radius: 16px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 26px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 8px;
+            color: #cbd5e1;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 15px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            border-color: #38bdf8;
+            box-shadow: 0 0 8px rgba(56, 189, 248, 0.2);
+        }
+
+        .form-group textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 8px;
+            color: #0f172a;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .btn-submit:hover {
+            background: #0ea5e9;
+        }
+
+        /* Support Channel Section */
+        .channel-section {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(51, 65, 85, 0.5);
+        }
+
+        .channel-section p {
+            font-size: 13px;
+            color: #94a3b8;
+            margin-bottom: 10px;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #25d366;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Helpdesk Center</h1>
+        <p>Submit your official ticket or query</p>
+    </div>
+
+    <form id="supportForm">
+        <div class="form-group">
+            <label for="category">Select Department</label>
+            <select id="category" required>
+                <option value="" disabled selected>Choose department...</option>
+                <option value="account">Account Access Support</option>
+                <option value="technical">Technical Issue</option>
+                <option value="billing">Billing & Subscriptions</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Your Email Address</label>
+            <input type="email" id="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Description of the Issue</label>
+            <textarea id="message" placeholder="Provide details about your query..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Ticket</button>
+    </form>
+
+    <div class="channel-section">
+        <p>For instant status updates and announcement notifications, follow us:</p>
+        <a href="https://whatsapp.com/channel/0029VbCXi879sBIDA6IIEH1Y" target="_blank" class="btn-whatsapp">
+            Join Our WhatsApp Channel
+        </a>
+    </div>
+</div>
+
+<script>
+    document.getElementById('supportForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Your query has been recorded. Our standard response time is 2-3 business days.');
+    });
+</script>
+
+</body>
+</html>
